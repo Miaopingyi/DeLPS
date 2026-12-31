@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "delps"
+version = "0.1.0"
+description = "Decoupled Low-Rank Prompt Subspace Learning for biomedical CLIP adaptation"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0", "torchvision>=0.15", "Pillow>=9", "openpyxl>=3.1", "clip @ git+https://github.com/openai/CLIP.git@d05afc436d78f1c48dc0dbf8e5980a9d471f35f6"]
+
+[project.scripts]
+delps = "delps.run:main"
+
+[tool.setuptools]
+packages = ["delps"]

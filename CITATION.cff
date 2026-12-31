@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the DeLPS paper."
+title: "Decoupled Low-Rank Prompt Subspace Learning for VLMs Adaptation in Biomedical Domain"
+type: software
+version: 0.1.0
+authors:
+  - family-names: Miao
+    given-names: Pingyi
+  - family-names: Chen
+    given-names: Xianlai
+  - family-names: Feng
+    given-names: Hao
+  - family-names: Wang
+    given-names: Yunbo
+  - family-names: An
+    given-names: Ying
+  - family-names: Ren
+    given-names: Linan
+  - family-names: Peng
+    given-names: Yuxin
